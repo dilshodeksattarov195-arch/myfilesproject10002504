@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderupdate",
+        "uuid": 20037008,
+        "checksum": "k96ani"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
